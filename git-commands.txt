@@ -4,3 +4,8 @@ git add file_name (u - s)
 git commit -m "Message" (s - t)
 git rm --cached file_nam
 git restore file_name
+git remote add origin https://github.com/Harshm217/github-for-devops.git
+git remote -v
+git remote set-url origin https://tokenadd/Harshm217/github-for-devops.gi
+git push origin master
+git log
