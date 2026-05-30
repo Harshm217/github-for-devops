@@ -9,5 +9,3 @@ git remote -v
 git remote set-url origin https://tokenadd/Harshm217/github-for-devops.gi
 git push origin master
 git log
-
-This is add some new changes
